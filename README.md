@@ -39,7 +39,7 @@ pip install -r requirements.txt
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/hendrix-04/Heart_disease
+git clone https://github.com/viral-kumawat/Heart-Disease-Prediction
 ```
 
 2. Install dependencies:
